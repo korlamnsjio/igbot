@@ -102,7 +102,7 @@ import urllib.request
 # --------------------------------------------------------------------------
 
 OWNER_NAME = "PRVR"
-OWNER_USERNAME = "praveerfucks"          # owner account (always an admin)
+OWNER_USERNAME = "twesty.12"          # owner account (always an admin)
 BOT_USERNAME = ""  # dynamically set from the main session account on login
 TZ = ZoneInfo("Asia/Kolkata")
 
